@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xuper TV</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background-color: #000000;
+            color: white;
+            padding: 40px 20px;
+        }
+        .contenedor {
+            text-align: center;
+            max-width: 600px;
+            width: 100%;
+        }
+        .logo-fondo {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 90%;
+            max-width: 900px;
+            opacity: 0.08;
+            z-index: 0;
+            pointer-events: none;
+        }
+        .logo-principal {
+            max-width: 400px;
+            width: 80%;
+            margin-bottom: 60px;
+        }
+        .subtitulo {
+            font-size: 22px;
+            color: #ffffff;
+            margin-bottom: 50px;
+        }
+        .boton {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            padding: 20px 50px;
+            background: linear-gradient(90deg, #0066cc, #0099ff);
+            color: #ffffff;
+            font-size: 22px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 50px;
+            border: 2px solid #00ccff;
+            box-shadow:
+                0 0 15px #0099ff,
+                0 0 30px #0066cc;
+            transition: all 0.3s ease;
+        }
+        .boton:hover {
+            transform: scale(1.05);
+            box-shadow:
+                0 0 25px #00ccff,
+                0 0 50px #0099ff;
+        }
+        .boton::before {
+            content: "";
+            width: 24px;
+            height: 24px;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='white' viewBox='0 0 24 24'%3E%3Cpath d='M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z'/%3E%3C/svg%3E");
+            background-size: contain;
+            background-repeat: no-repeat;
+        }
+        .footer {
+            margin-top: 80px;
+            font-size: 14px;
+            color: #4477aa;
+        }
+        @media (max-width: 480px) {
+            .subtitulo { font-size: 18px; }
+            .boton { padding: 16px 35px; font-size: 18px; }
+        }
+    </style>
+</head>
+<body>
+    <img src="logo.png" alt="" class="logo-fondo">
+    
+    <div class="contenedor">
+        <img src="logo.png" alt="Xuper TV" class="logo-principal">
+        <p class="subtitulo">Descarga la aplicación oficial</p>
+        <a href="XuperTV.apk" download="XuperTV.apk" class="boton">
+            DESCARGAR AHORA
+        </a>
+        <div class="footer">
+            &copy; 2026 Xuper TV - Todos los derechos reservados
+        </div>
+    </div>
+</body>
+</html>
